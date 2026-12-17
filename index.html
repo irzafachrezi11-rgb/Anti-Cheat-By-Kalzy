@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STOP CHEAT - PREMIUM</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+  body{background:#07070f;color:#fff}
+  .wrap{max-width:480px;margin:auto;padding:20px;min-height:100vh;position:relative;z-index:2}
+  .login-box{margin-top:40px;text-align:center}
+  .shield{width:110px;height:110px;margin:auto;background:linear-gradient(135deg,#ff0033,#a100ff);border-radius:28px;display:flex;align-items:center;justify-content:center;font-size:58px;box-shadow:0 0 35px #ff0033aa}
+  .logo{font-size:38px;font-weight:900;margin-top:16px;background:linear-gradient(90deg,#ff0033,#a100ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .sub{font-size:12px;opacity:.65;letter-spacing:3px;margin-top:4px}
+  .premium-badge{display:inline-block;margin-top:12px;padding:5px 14px;border-radius:20px;background:linear-gradient(90deg,#FFD700,#FFA500);color:#000;font-size:11px;font-weight:900}
+  .card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:22px;padding:20px;margin-top:16px;text-align:left}
+  .card label{font-size:12px;opacity:.7}
+  .card input{width:100%;margin-top:8px;padding:14px 15px;border-radius:13px;border:1px solid rgba(255,255,255,.2);background:#12121f;color:#fff;font-size:15px;outline:none}
+  .btn{display:block;text-align:center;padding:15px;border-radius:14px;font-weight:900;margin-top:14px;background:linear-gradient(90deg,#ff0033,#a100ff);color:#fff;cursor:pointer;border:none;width:100%;font-size:15px}
+  .btn2{background:#1a1a2e;border:1px solid #333}
+  .small{font-size:11px;opacity:.55;margin-top:12px;line-height:1.5;text-align:center}
+  .ver{font-size:11px;opacity:.4;text-align:center;margin-top:18px}
+  .top{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+  .top b{font-size:18px}.top span{font-size:11px;background:#00c853;padding:4px 10px;border-radius:20px;font-weight:bold}
+  .profile{background:linear-gradient(135deg,rgba(255,0,51,.3),rgba(161,0,255,.3));border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:16px;margin-top:16px;display:flex;gap:14px;align-items:center}
+  .avatar{width:55px;height:55px;border-radius:50%;background:linear-gradient(135deg,#ff0033,#a100ff);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;flex-shrink:0}
+  .avatar-big{width:85px;height:85px;font-size:38px;margin:auto}
+  .card h2{font-size:17px;margin-bottom:6px}.card p{font-size:13px;line-height:1.6;opacity:.85}
+  .badge{display:inline-block;padding:5px 10px;border-radius:20px;font-size:11px;font-weight:bold;margin:4px 4px 0 0}
+  .red{background:#ff0033}.purple{background:#a100ff}.green{background:#00c853}.orange{background:#ff6d00}.gold{background:#FFD700;color:#000}
+  .list div{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:13px;line-height:1.5}.list b{color:#ffcc00}
+  .big{font-size:30px;text-align:center;margin:10px 0}
+  .sensi-box{background:#12121f;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:13px;margin-top:10px}.sensi-box b{color:#00ff88}
+  .sensi-row{display:flex;justify-content:space-between;font-size:13px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+  .bottom{position:fixed;bottom:0;left:0;right:0;z-index:5;background:rgba(10,10,20,.95);border-top:1px solid rgba(255,255,255,.1)}
+  .bottom-in{max-width:480px;margin:auto;display:flex;justify-content:space-around;padding:10px 0 16px;font-size:11px;text-align:center}
+  .bottom-in div{opacity:.5;cursor:pointer;padding:5px 10px;border-radius:10px}.bottom-in div.on{opacity:1;color:#ff4d6d;font-weight:bold;background:rgba(255,0,51,.15)}
+  .pad-bottom{height:90px}.stat{display:flex;gap:10px;margin-top:12px}.stat div{flex:1;background:#12121f;border-radius:14px;padding:12px;text-align:center}.stat b{font-size:18px;display:block}.stat span{font-size:11px;opacity:.6}
+  .cheat-card{background:#12121f;border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:15px;margin-top:12px}.cheat-card h3{font-size:15px;margin-bottom:6px}.cheat-card p{font-size:12.5px;line-height:1.6;opacity:.85}
+  .cheat-tag{font-size:10px;padding:4px 9px;border-radius:20px;font-weight:900;margin-bottom:8px;display:inline-block}
+  .scan-box{background:linear-gradient(135deg,rgba(0,255,136,.15),rgba(0,150,255,.15));border:1px solid #00ff88aa}
+  .credit{border-color:#FFD700!important;background:linear-gradient(135deg,rgba(255,215,0,.15),rgba(255,0,51,.15))!important;text-align:center}.credit b{color:#FFD700!important}
+  .check-item{display:flex;gap:10px;align-items:flex-start;background:#12121f;border:1px solid rgba(255,255,255,.1);border-radius:13px;padding:12px;margin-top:10px;cursor:pointer}
+  .check-item input{width:20px;height:20px;flex-shrink:0;margin-top:2px;accent-color:#00ff88}
+  .check-item.done{border-color:#00ff88;background:rgba(0,255,136,.08)}
+  .progress{height:10px;background:#222;border-radius:20px;overflow:hidden;margin-top:12px}.progress div{height:100%;width:0%;background:linear-gradient(90deg,#00ff88,#00c3ff);transition:width .3s}
+  #loginMsg{color:#ffcc00;font-size:12px;min-height:18px;margin-top:10px;text-align:center}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="pageLogin" class="wrap">
+  <div class="login-box">
+    <div class="shield">🛡️</div>
+    <div class="logo">STOP CHEAT</div>
+    <div class="sub">PREMIUM • ANTI BANNED CLUB</div>
+    <div class="premium-badge">⭐ PREMIUM MEMBER ⭐</div>
+    <div class="card">
+      <label>NICKNAME GAME KAMU</label>
+      <input id="nickInput" type="text" placeholder="Contoh: KALZY" maxlength="15">
+      <label style="margin-top:14px;display:block">KODE AKSES PREMIUM</label>
+      <input id="codeInput" type="text" placeholder="Isi aja: STOPCHEAT">
+      <p id="loginMsg"></p>
+      <!-- INI YANG DIBENERIN: onclick langsung, gak pake addEventListener -->
+      <button type="button" class="btn" onclick="doLogin()">MASUK SEKARANG 🔥</button>
+      <button type="button" class="btn btn2" onclick="doGuest()">MASUK SEBAGAI TAMU 👁️</button>
+      <p class="small">Dengan masuk, kamu setuju untuk <b>berhenti pakai cheat</b>: APK Mod, Mod Menu, Panel, Injector, Proxy, File.<br><br>🔒 Aman 100% - Tanpa password game, tanpa root.</p>
+    </div>
+    <p class="ver">WEB / APK BY KALZY • DEVELOPER KALZCRACKED<br>STOP CHEAT v2.4 PREMIUM • OB56 • 2026</p>
+    <!-- Tombol tes darurat -->
+    <button type="button" onclick="forceMasuk()" style="background:none;border:1px dashed #666;color:#888;padding:8px 12px;border-radius:10px;font-size:11px;margin-top:10px;cursor:pointer">⚙️ Kalo tombol atas gak bisa, klik ini buat paksa masuk</button>
+  </div>
+</div>
+
+<!-- HOME -->
+<div id="pageHome" class="wrap" style="display:none">
+  <div class="top"><b>🔥 STOP CHEAT</b><span>● PREMIUM AKTIF</span></div>
+  <div class="profile"><div class="avatar" id="avatarLetter">K</div><div><b id="showNick" style="font-size:17px">Player</b><br><span style="font-size:12px;opacity:.7">Status: <b style="color:#00ff88">BERSIH • NO CHEAT</b></span><br><span style="font-size:11px;opacity:.6">Rank: Tobat Pro</span></div></div>
+  <div class="stat"><div><b>1</b><span>HARI NO CHEAT</span></div><div><b>100%</b><span>AKUN AMAN</span></div><div><b>PRO</b><span>SKILL ASLI</span></div></div>
+  <div class="card" style="border-color:#ff0033;background:linear-gradient(135deg,rgba(255,0,51,.25),rgba(161,0,255,.25))">
+    <h2>⚠️ Cheat Yang Harus Lu Tinggalin:</h2>
+    <div><span class="badge red">APK MOD</span><span class="badge purple">MOD MENU</span><span class="badge orange">PANEL</span><span class="badge red">INJECTOR</span><span class="badge purple">PROXY / FILE</span></div>
+    <p style="margin-top:10px">Mau root / no-root sama aja, sistem Garena ngeliat pola aim & file game yang aneh.</p>
+  </div>
+  <div class="card"><div class="big">😱 3 HARI ➜ 7 HARI ➜ PERMANEN</div><p style="text-align:center">Alur banned. Gak ada cheat yang 100% aman.</p><div class="list"><div>❌ <b>APK Mod:</b> Sering ada virus / maling akun</div><div>❌ <b>Mod Menu / Panel:</b> Update OB baru = langsung ke-detect</div><div>❌ <b>Injector / Proxy / File:</b> Ngubah file game = bukti banned paling gampang</div><div>❌ <b>Akun Sultan:</b> Top up jutaan bisa hilang 1 detik</div></div></div>
+  <div class="card" style="border-color:#00ff88"><h2>✅ Janji Hari Ini</h2><button type="button" class="btn" onclick="alert('Mantap! Mulai hari ini NO CHEAT! 🔥')">SAYA JANJI NO CHEAT LAGI 🔥</button></div>
+  <div class="pad-bottom"></div>
+</div>
+
+<!-- ANTI CHEAT -->
+<div id="pageAnti" class="wrap" style="display:none">
+  <div class="top"><b>🛡️ ANTI CHEAT</b><span>● SCAN AKTIF</span></div>
+  <div class="card scan-box"><h2>🔍 CEK ID FF KAMU</h2><p>Masukin ID FF lu, terus scan.</p><label style="margin-top:12px;display:block">ID FREE FIRE</label><input id="ffIdInput" type="text" placeholder="Contoh: 1234567890"><label style="margin-top:12px;display:block">NICKNAME (OPSIONAL)</label><input id="ffNickInput" type="text" placeholder="Contoh: KALZY"><button type="button" class="btn" onclick="doScan()">SCAN ID SEKARANG 🔍</button><p id="scanResult" class="small" style="opacity:1"></p><p class="small">Scan ini cuma edukasi. TIDAK meminta password.</p></div>
+  <div class="card" style="border-color:#ff0033"><h2>🧹 HAPUS JEJAK CHEAT</h2><p>Centang satu-satu yang udah lu lakuin.</p><div class="progress"><div id="cleanBar"></div></div><p id="cleanText" style="font-size:12px;margin-top:8px;text-align:center">Progress: 0%</p>
+    <label class="check-item"><input type="checkbox" class="clean-check" onchange="updateClean()"><span><b>1. Hapus APK Mod / Panel / Injector</b><br>Cek di Setelan > Aplikasi, hapus apk bukan dari Play Store.</span></label>
+    <label class="check-item"><input type="checkbox" class="clean-check" onchange="updateClean()"><span><b>2. Hapus File Cheat di File Manager</b><br>Cek folder Download / Android, hapus file aneh.</span></label>
+    <label class="check-item"><input type="checkbox" class="clean-check" onchange="updateClean()"><span><b>3. Hapus Cache & Data Game Mod</b><br>Setelan > Aplikasi > Free Fire > Hapus Cache.</span></label>
+    <label class="check-item"><input type="checkbox" class="clean-check" onchange="updateClean()"><span><b>4. Ganti Password FF + Gmail</b><br>Ganti dari aplikasi resmi, bukan link Telegram.</span></label>
+    <label class="check-item"><input type="checkbox" class="clean-check" onchange="updateClean()"><span><b>5. Aktifin Verifikasi 2 Langkah</b><br>Di Google & akun FF lu.</span></label>
+    <label class="check-item"><input type="checkbox" class="clean-check" onchange="updateClean()"><span><b>6. Install Ulang FF Dari Play Store</b><br>File ori 100%, paling aman.</span></label>
+    <button type="button" class="btn" onclick="checkClean()">CEK HASIL BERSIH-BERSIH 🧹</button><button type="button" class="btn btn2" onclick="resetClean()">RESET CHECKLIST</button><p id="cleanResult" class="small" style="opacity:1"></p>
+  </div>
+  <div class="card"><h2>📖 KENAPA CHEAT ITU BAHAYA?</h2><p>Sistem Garena sekarang ngeliat <b>cara main lu</b>, bukan cuma apk-nya. Aim tiba-tiba 100% headshot, movement aneh, damage gak wajar = langsung masuk log curiga.</p></div>
+  <div class="cheat-card"><span class="cheat-tag red">1. APK MOD</span><h3>📦 APK Mod - Game Palsu</h3><p>Game FF yang udah diutak-atik. Bahaya: gampang banned, banyak disisipin virus / keylogger / pencuri akun, kalo update OB langsung error.</p></div>
+  <div class="cheat-card"><span class="cheat-tag purple">2. MOD MENU</span><h3>🎛️ Mod Menu</h3><p>Menu tambahan di dalam game (Aimbot, ESP, No Recoil). Paling gampang ke-detect karena ada program lain yang nempel ke game. 1 detik ON aja udah ke-log.</p></div>
+  <div class="cheat-card"><span class="cheat-tag orange">3. PANEL</span><h3>🖥️ Panel</h3><p>Cheat langganan pake key. Kalo panel ke-detect sekali, semua user-nya ke-banned bareng. Banyak juga yang SCAM, udah bayar key gak dikirim.</p></div>
+  <div class="cheat-card"><span class="cheat-tag red">4. INJECTOR</span><h3>💉 Injector</h3><p>Nyuntikin kode cheat ke game yang lagi jalan. Minta izin aneh-aneh, HP lu bisa di-remote orang. Jangan pernah install dari luar Play Store.</p></div>
+  <div class="cheat-card"><span class="cheat-tag purple">5. PROXY / FILE</span><h3>📁 Proxy / File Cheat</h3><p>Ngubah file game sekecil apapun udah pelanggaran berat. Banned-nya gak langsung, tiba-tiba pas push rank akun ke-logout permanen.</p></div>
+  <div class="card"><h2>🚨 Ciri HP Kena Cheat</h2><div class="list"><div>1. Game sering force close</div><div>2. Akun tiba-tiba logout / login perangkat lain</div><div>3. Ada file aneh di Download / Android</div><div>4. HP panas & boros padahal gak main</div><div>5. Muncul iklan sendiri</div></div></div>
+  <div class="pad-bottom"></div>
+</div>
+
+<!-- SETTING -->
+<div id="pageSetting" class="wrap" style="display:none">
+  <div class="top"><b>⚙️ SETTING GACOR</b><span>● LEGAL 100%</span></div>
+  <p style="font-size:12px;opacity:.7;margin-top:8px">Setting legal, bukan cheat. Cuma DPI, sensi & cara drag.</p>
+  <div class="card" style="border-color:#FFD700"><h2>📱 DPI GACOR</h2><div class="sensi-box"><div class="sensi-row"><span>Stabil</span><b>360 - 400</b></div><div class="sensi-row"><span>Licin</span><b>480 - 550</b></div><div class="sensi-row"><span>Pemula</span><b>360</b></div><div class="sensi-row"><span>Cara</span><span style="font-size:11px">Setelan > Tentang Ponsel > Ketuk MIUI 7x > Opsi Pengembang > Lebar Terkecil</span></div></div></div>
+  <div class="card"><h2>🎯 SENSI GACOR</h2><div class="sensi-box"><b>🔥 PRESET 1: DRAG HEADSHOT</b><div class="sensi-row"><span>Lihat Sekeliling</span><b>185</b></div><div class="sensi-row"><span>Red Dot</span><b>175</b></div><div class="sensi-row"><span>Scope 2x</span><b>170</b></div><div class="sensi-row"><span>Scope 4x</span><b>165</b></div><div class="sensi-row"><span>Sniper</span><b>140</b></div><div class="sensi-row"><span>Lihat Bebas</span><b>180</b></div></div><div class="sensi-box"><b>🛡️ PRESET 2: PEMULA</b><div class="sensi-row"><span>Lihat</span><b>150</b></div><div class="sensi-row"><span>Red Dot</span><b>145</b></div><div class="sensi-row"><span>2x</span><b>140</b></div><div class="sensi-row"><span>4x</span><b>130</b></div><div class="sensi-row"><span>Sniper</span><b>110</b></div></div><div class="sensi-box"><b>⚡ PRESET 3: RUSH</b><div class="sensi-row"><span>Lihat</span><b>200</b></div><div class="sensi-row"><span>Red Dot</span><b>195</b></div><div class="sensi-row"><span>2x</span><b>185</b></div><div class="sensi-row"><span>4x</span><b>175</b></div><div class="sensi-row"><span>Sniper</span><b>150</b></div></div></div>
+  <div class="card"><h2>👆 CARA DRAG BENAR</h2><div class="list"><div><b>1. Jempol:</b> Di tombol tembak, drag dari situ, bukan layar kosong.</div><div><b>2. Flick:</b> Nyentil cepet ke atas dikit, dari badan ➜ kepala.</div><div><b>3. Drag + Jongkok:</b> Pas deket, drag + jongkok, aim naik ke kepala.</div><div><b>4. Jangan panik:</b> Gak kena? Lepas, reset, drag lagi.</div><div><b>5. Latihan:</b> Training, M1887 / M1014, 1 drag 1 kill, 15 menit / hari.</div></div></div>
+  <div class="card"><h2>🎯 TOMTEM / HUD</h2><div class="list"><div><b>Tembak:</b> 55-65, transparansi 30%, kanan bawah</div><div><b>Jongkok:</b> Deket tembak</div><div><b>Lompat:</b> Di atas tembak dikit</div><div><b>Tips:</b> Jangan sering ganti HUD, butuh hafalan otot 3-7 hari</div></div></div>
+  <div class="card"><h2>🔥 HP BIAR GAK LAG</h2><div class="list"><div>✅ Animasi 0.5x / Mati</div><div>✅ Refresh Rate 120Hz</div><div>✅ Game Turbo ON</div><div>✅ Grafik Smooth + High FPS</div><div>✅ Bersihin RAM sebelum main</div></div></div>
+  <div class="pad-bottom"></div>
+</div>
+
+<!-- PROFIL -->
+<div id="pageProfil" class="wrap" style="display:none">
+  <div class="top"><b>👤 PROFIL</b><span>● PREMIUM</span></div>
+  <div class="card" style="text-align:center"><div class="avatar avatar-big" id="avatarBig">K</div><h2 id="profilNick" style="margin-top:12px;font-size:22px">Player</h2><span class="badge gold">⭐ PREMIUM</span><span class="badge green">NO CHEAT</span><p style="margin-top:10px">ID Member: <b>SC-2026-001</b><br>ID FF: <b id="profilFFId">Belum di-scan</b><br>Rank: Tobat Pro 🔥</p></div>
+  <div class="card"><h2>📊 Statistik</h2><div class="stat"><div><b>1 Hari</b><span>No Cheat</span></div><div><b>0</b><span>Peringatan</span></div><div><b>100%</b><span>Akun Aman</span></div></div><div class="list"><div>🎯 Misi: Latihan drag 15 menit</div><div>🏆 Achievement: Sudah Tobat - Terbuka!</div></div></div>
+  <div class="card credit"><h2>🛡️ WEB / APK BY KALZY</h2><p style="text-align:center;margin-top:6px">DEVELOPER: <b>KALZCRACKED</b><br>Thanks udah mampir & tobat cheat bareng!</p><span class="badge gold">BY KALZY</span><span class="badge purple">DEV: KALZCRACKED</span></div>
+  <div class="card"><h2>⚙️ Akun</h2><button type="button" class="btn btn2" onclick="alert('Profil disimpan!')">SIMPAN PROFIL</button><button type="button" class="btn" style="background:#333" onclick="doLogout()">LOGOUT</button></div>
+  <p class="small">WEB / APK BY KALZY • DEVELOPER KALZCRACKED<br>STOP CHEAT v2.4 PREMIUM</p>
+  <div class="pad-bottom"></div>
+</div>
+
+<div id="bottomNav" class="bottom" style="display:none">
+  <div class="bottom-in">
+    <div id="navHome" class="on" onclick="goPage('Home')">🏠<br>Home</div>
+    <div id="navAnti" onclick="goPage('Anti')">🛡️<br>Anti Cheat</div>
+    <div id="navSetting" onclick="goPage('Setting')">⚙️<br>Setting</div>
+    <div id="navProfil" onclick="goPage('Profil')">👤<br>Profil</div>
+  </div>
+</div>
+
+<script>
+// FUNGSI GLOBAL - sengaja di luar, biar onclick pasti nemu
+var currentNick = "Player";
+function showPage(name){
+  var pages = ['Login','Home','Anti','Setting','Profil'];
+  for(var i=0;i<pages.length;i++){
+    var el = document.getElementById('page'+pages[i]);
+    if(el) el.style.display = (pages[i]===name) ? 'block' : 'none';
+  }
+  var navs = ['Home','Anti','Setting','Profil'];
+  for(var j=0;j<navs.length;j++){
+    var n = document.getElementById('nav'+navs[j]);
+    if(n) n.className = (navs[j]===name) ? 'on' : '';
+  }
+  window.scrollTo(0,0);
+}
+function goPage(n){ showPage(n); }
+function doLogin(){
+  var nick = document.getElementById('nickInput').value;
+  var code = document.getElementById('codeInput').value;
+  var msg = document.getElementById('loginMsg');
+  if(!nick || nick.trim()===""){ msg.innerHTML = "⚠️ Isi nickname dulu bro!"; return; }
+  if(!code || code.trim()===""){ msg.innerHTML = "⚠️ Isi kode dulu, isi aja STOPCHEAT"; return; }
+  currentNick = nick.trim();
+  document.getElementById('showNick').innerText = currentNick;
+  document.getElementById('profilNick').innerText = currentNick;
+  document.getElementById('avatarLetter').innerText = currentNick.charAt(0).toUpperCase();
+  document.getElementById('avatarBig').innerText = currentNick.charAt(0).toUpperCase();
+  msg.innerHTML = "✅ Berhasil! Lagi masuk...";
+  document.getElementById('bottomNav').style.display = 'block';
+  showPage('Home');
+}
+function doGuest(){
+  currentNick = "Tamu Premium";
+  document.getElementById('showNick').innerText = currentNick;
+  document.getElementById('profilNick').innerText = currentNick;
+  document.getElementById('avatarLetter').innerText = "T";
+  document.getElementById('avatarBig').innerText = "T";
+  document.getElementById('bottomNav').style.display = 'block';
+  showPage('Home');
+}
+function forceMasuk(){ doGuest(); }
+function doLogout(){
+  document.getElementById('bottomNav').style.display = 'none';
+  document.getElementById('loginMsg').innerHTML = "Kamu udah logout. Login lagi yuk!";
+  showPage('Login');
+}
+function doScan(){
+  var id = document.getElementById('ffIdInput').value;
+  var nick = document.getElementById('ffNickInput').value || currentNick;
+  var res = document.getElementById('scanResult');
+  if(!id || id.trim()===""){ alert("Isi ID FF lu dulu bro!"); return; }
+  res.innerHTML = "⏳ Lagi scan ID "+id+"...";
+  setTimeout(function(){
+    res.innerHTML = "✅ SCAN SELESAI!<br>ID: <b>"+id+"</b> | Nick: <b>"+nick+"</b><br>Status: <b style='color:#00ff88'>AMAN - TIDAK ADA RIWAYAT CHEAT</b>";
+    document.getElementById('profilFFId').innerText = id;
+  }, 800);
+}
+function updateClean(){
+  var checks = document.getElementsByClassName('clean-check');
+  var done = 0;
+  for(var i=0;i<checks.length;i++){
+    var item = checks[i].parentElement;
+    if(checks[i].checked){ done++; item.classList.add('done'); } else { item.classList.remove('done'); }
+  }
+  var pct = Math.round(done/checks.length*100);
+  document.getElementById('cleanBar').style.width = pct + '%';
+  document.getElementById('cleanText').innerText = 'Progress: ' + pct + '% - ' + done + ' dari ' + checks.length + ' selesai';
+}
+function checkClean(){
+  var checks = document.querySelectorAll('.clean-check:checked');
+  var res = document.getElementById('cleanResult');
+  if(checks.length===0){ res.innerText = '❌ Belum ada yang dicentang! Mulai dari hapus APK Mod dulu.'; }
+  else if(checks.length < 6){ res.innerText = '⚠️ Baru '+checks.length+'/6. Lanjutin sampe 100%!'; }
+  else { res.innerHTML = '✅ 100% BERSIH! HP & akun lu udah bersih dari jejak cheat!'; alert('MANTAP! 100% BERSIH! 🔥'); }
+}
+function resetClean(){
+  var checks = document.getElementsByClassName('clean-check');
+  for(var i=0;i<checks.length;i++){ checks[i].checked = false; }
+  updateClean();
+  document.getElementById('cleanResult').innerText = 'Checklist di-reset.';
+}
+</script>
+</body>
+</html>
